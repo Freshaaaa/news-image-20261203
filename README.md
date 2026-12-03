@@ -35,7 +35,7 @@ a date-check strip and a status legend.
 ## Files
 
 - `poster.html` — the page that draws the image (HTML + inline SVG).
-- `entry.png` — the rendered image, 1024×1024, 353,913 bytes.
+- `entry.png` — the rendered image, 1024×1024, 353,200 bytes.
 - `main.py` — the entry program: copies `entry.png` to
   `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Byte-for-byte copy, no network, deterministic.

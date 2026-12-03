@@ -54,7 +54,7 @@ vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 353,913 bytes, under the 1 MiB cap.
+bytes. The PNG is 353,200 bytes, under the 1 MiB cap.
 """
 
 import os

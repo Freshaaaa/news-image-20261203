@@ -91,6 +91,13 @@ bill (unverified timing) — the image carries no date-risky story.
   Atlantic. Hero scene cropped to the skyline-and-flames band
   (viewBox y 100–412) and both fires enlarged (tips + glow) so they
   read at the poster's size. PNG 353,913 bytes.
+- **v9 (Epstein date fix)** — the user asked if anything was left.
+  One real catch: the Epstein card said "Senate passes it
+  unanimously", but that vote was 2 Dec; the 3 Dec news is that the
+  bill is on Trump's desk and the White House won't say if he signs.
+  Reworded to "Unanimous in the Senate; now on Trump's desk."
+  Everything else (map, hero, cards, briefs, date check) was
+  re-checked and matches the winners' format. PNG 353,200 bytes.
 
 ## Entry program
 
