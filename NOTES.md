@@ -58,10 +58,24 @@ bill (unverified timing) — the image carries no date-risky story.
   20,000 shelters, Ressa at the ICC, Gambia marbles). Hero shrank
   412→360px, cells 180→150px. Total: 15 story items. PNG 218,221
   bytes.
+- **v6 (dense, 45 stories)** — the user asked how many stories the
+  top entries use. Checked live: the 29 Nov competition's top 3 use
+  45, 49 and 46 stories (13–15 illustrated cards + 31–36 one-line
+  briefs with sources, plus a map, a UTC strip, a date-check strip
+  and a status legend). Rebuilt in that format: hero + 12 cards +
+  32 briefs = 45, with a stats bar, a region count, a date-check
+  strip and a CONFIRMED/REPORTED legend. Research added ~30 more
+  verified 3 Dec stories (markets, sport, tech, Africa, Europe).
+  Near-miss caught by verification: Warren Buffett DID die at 96,
+  but on 1 Dec (Berkshire release + WSJ/CNN), so he is in the
+  date-check strip as left out, not a story. First render overflowed
+  the page (briefs 44–45 + date check + legend cut off); fixed by
+  shrinking hero 182→165px, cards 121→110px, briefs 11→10.5px and
+  shortening the longest briefs. PNG 340,327 bytes.
 
 ## Entry program
 
 `main.py` copies `entry.png` byte-for-byte to
 `$MAKEFUN_OUTPUT_DIR/entry.png`. Run twice locally: identical bytes
-both times (sha256 checked). PNG 218,221 bytes, 1024×1024 — inside
+both times (sha256 checked). PNG 340,327 bytes, 1024×1024 — inside
 the 1 MiB / 1024×1024 gate.

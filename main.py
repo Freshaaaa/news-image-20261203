@@ -1,44 +1,55 @@
 """News-image entry for make.fun competition news-image-20261203.
 
-The entry is a single 1024x1024 PNG, "3 December 2026 — The World in
-One Day": a newspaper front page summing up Thursday 3 December 2026.
+The entry is a single 1024x1024 PNG, "Thursday 3 December 2026 — The
+World on One Page": a dense front page summing up Thursday 3 December
+2026 in 45 dated stories, in the format the series' winners use.
 
 Layout (top to bottom):
-  * Masthead naming the day: THURSDAY 3 DECEMBER 2026.
+  * Masthead naming the day, a red subline of the top headlines, a
+    six-number stats bar (24 killed in Ukraine, 5,366 Nepal toll,
+    +2.05C November, 177-65 India vote, 100+ feared dead, $95.53
+    Brent) and a region count (W. Europe 7, E. Europe 7, Mideast 6,
+    N. America 6, Global 5, Africa 4, SE Asia 4, E. Asia 3, S. Asia 2,
+    S. America 1 = 45).
   * Hero — KYIV UNDER FIRE: a night skyline of Kyiv under drone attack,
     smoke rising and fires on the rooftops. Russian strikes killed at
     least 24 people across Ukraine (10 in the capital); the German
     embassy and the National Opera were hit. NATO foreign ministers met
     in Brussels the same day and US Secretary of State Marco Rubio
     warned the war could "metastasize".
-  * Six panels: NEPAL (3,915 missing declared dead from the August
-    glacial flood, toll now 5,366); KIM IN BEIJING (first state visit
-    by a North Korean leader in 44 years ends after talks with Xi);
-    NOVEMBER +2.05C (first month ever past 2C above pre-industrial);
-    CHIPS TO CHINA (Nvidia's Huang tells the Senate some AI chips
-    reached China; Lutnick to testify Dec 17); EPSTEIN BILL (Senate
-    passes it unanimously; now on Trump's desk); INDIA: SEATS +50%
-    (Parliament passes delimitation; a third of seats reserved for
-    women from 2029).
-  * The Day in Brief — eight one-liners: NATO split on shooting down
-    missiles over Ukraine; Kharkiv bus station strike kills 6; Kim
-    tours Tianjin; Houthi missile debris wounds 4 in Riyadh; 100+
-    feared dead as a migrant boat sinks off Mauritania; storm floods
-    20,000 shelters in Gaza; Ressa faces judges' questions at
-    Duterte's ICC trial; Gambia votes with marbles in Saturday's
-    election.
-  * Footer repeating the date.
+  * Twelve story cards, each with a region label, a status pill
+    (CONFIRMED / REPORTED) and its outlet: Nepal (5,366 dead), Kim in
+    Beijing, November +2.05C, chips to China, Epstein bill, India
+    seats +50%, Ressa at the ICC, Houthi missile, boat sinks off
+    Mauritania, Gaza storm, Brent $95.53, Ford leaves Cologne.
+  * Also on Thursday 3 December — 32 more dated stories, each with
+    its source, numbered 14-45 in three columns: NATO split, Kharkiv
+    bus station, Kim's Tianjin tour, US Supreme Court, Canada
+    cyberattack, Gemini 4 Live, Spotify Wrapped, Norway Nobel chair,
+    Germany space package, UK bank account, OSCE, Russia space
+    launches, Siberian cold, Gambia marbles, Hezbollah, Zelensky on
+    Trump, UN chief on Iran, Rosneft, Hormuz drones, Switzerland
+    cyberattacks, Banque Populaire, South Korea exam ban, Abiy,
+    Lutnick, Sara Duterte, ICC drug matrix, Pakistan, Trump budget,
+    Ghana banknote, gold and Nvidia, BG Pathum, Santos.
+  * Date check: every story is from Thu 3 Dec 2026; the strip names
+    what was left out because it is not 3 Dec (Buffett dies Dec 1,
+    Marsh's 119 Dec 2, China's space test Dec 2, NSA warning Dec 2).
+  * Legend for the status pills; scenes are drawings, not photos.
 
 Every fact on the image was checked against reporting published on
-3 December 2026 (CNN, Reuters, BBC/AFP, Copernicus, CSIS) before it
-was drawn; nothing on the page is invented or speculative.
+3 December 2026 (CNN, Reuters, BBC/AFP, Copernicus, CSIS, Hindu
+BusinessLine, Al Jazeera, GMA, Deccan Chronicle and others) before it
+was drawn; nothing on the page is invented or speculative. The one
+near-miss is recorded in NOTES.md: Warren Buffett did die at 96, but
+on 1 December, so he is in the date-check strip, not in the stories.
 
 The image itself is drawn by poster.html in this repository (flat
 vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 218,221 bytes, under the 1 MiB cap.
+bytes. The PNG is 340,327 bytes, under the 1 MiB cap.
 """
 
 import os

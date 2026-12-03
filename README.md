@@ -1,41 +1,40 @@
-# 3 December 2026 — The World in One Day
+# Thursday 3 December 2026 — The World on One Page
 
 Entry for the make.fun competition **news-image-20261203**
 ("Sum up 3 December's world news in one image").
 
 ## What it is
 
-A newspaper front page, 1024×1024 PNG, drawn as flat vector art with
-real text — no photographs, no AI-generated imagery. It names the day
-in the masthead and the footer, leads with the day's biggest story
-(Kyiv under Russian strikes, as NATO meets in Brussels), and carries
-five more verified stories plus a "More from the day" strip:
+A dense one-page front page, 1024×1024 PNG, drawn as flat vector art
+with real text — no photographs, no AI-generated imagery. It names the
+day in the masthead and carries **45 dated stories** in the format the
+series' recent winners use (45–49 stories): a stats bar, a region
+count, a hero, twelve story cards with status pills and sources, 32
+one-line briefs with sources, a date-check strip and a status legend.
 
-- **Kyiv under fire** — at least 24 killed across Ukraine, 10 in the
-  capital; German embassy and National Opera hit; Rubio warns the war
-  could "metastasize".
-- **Nepal: 5,366 dead** — 3,915 missing declared dead from the August
-  glacial flood.
-- **Kim in Beijing** — first state visit by a North Korean leader in
-  44 years ends after talks with Xi.
-- **November: +2.05°C** — first month ever past 2°C above
-  pre-industrial.
-- **Chips to China** — Nvidia's Huang tells the Senate some AI chips
-  reached China; Lutnick to testify Dec 17.
-- **Epstein bill** — Senate passes it unanimously; now on Trump's desk.
-- **India: seats +50%** — Parliament passes delimitation; a third of
-  seats reserved for women from 2029.
-
-Plus **The Day in Brief**: NATO split on shooting down missiles,
-Kharkiv bus station strike (6 killed), Kim's Tianjin tour, Houthi
-missile debris wounding 4 in Riyadh, 100+ feared dead off Mauritania,
-storm flooding 20,000 shelters in Gaza, Ressa facing judges' questions
-at Duterte's ICC trial, Gambia voting with marbles.
+- **Hero: Kyiv under fire** — at least 24 killed across Ukraine, 10 in
+  the capital; German embassy and National Opera hit; Rubio warns the
+  war could "metastasize".
+- **Twelve cards** — Nepal 5,366 dead; Kim in Beijing; November
+  +2.05°C; chips to China; Epstein bill; India seats +50%; Ressa at
+  the ICC; Houthi missile; boat sinks off Mauritania; Gaza storm;
+  Brent $95.53; Ford leaves Cologne.
+- **32 briefs** — NATO split, Kharkiv, Kim's Tianjin tour, US Supreme
+  Court, Canada cyberattack, Gemini 4 Live, Spotify Wrapped, Norway
+  Nobel chair, Germany space package, UK bank account, OSCE, Russia
+  space launches, Siberian cold, Gambia marbles, Hezbollah, Zelensky
+  on Trump, UN chief on Iran, Rosneft, Hormuz drones, Switzerland
+  cyberattacks, Banque Populaire, South Korea exam ban, Abiy, Lutnick,
+  Sara Duterte, ICC drug matrix, Pakistan, Trump budget, Ghana
+  banknote, gold and Nvidia, BG Pathum, Santos.
+- **Date check** — every story is from Thu 3 Dec 2026; Buffett (died
+  Dec 1), Marsh's 119 (Dec 2), China's space test (Dec 2) and the NSA
+  warning (Dec 2) are named as left out, not 3 Dec.
 
 ## Files
 
 - `poster.html` — the page that draws the image (HTML + inline SVG).
-- `entry.png` — the rendered image, 1024×1024, 218,221 bytes.
+- `entry.png` — the rendered image, 1024×1024, 340,327 bytes.
 - `main.py` — the entry program: copies `entry.png` to
   `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Byte-for-byte copy, no network, deterministic.
