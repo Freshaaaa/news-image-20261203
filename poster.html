@@ -58,10 +58,13 @@
   .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 7px; }
   .card {
     background: #fffdf6; border-top: 3px solid #141414;
-    padding: 6px 8px 5px 8px; height: 110px; position: relative;
+    padding: 5px 8px 4px 8px; height: 110px; position: relative;
+    display: flex; gap: 6px;
   }
+  .scene-thumb { width: 48px; height: 48px; flex: none; margin-top: 1px; }
+  .scene-thumb svg { width: 48px; height: 48px; display: block; }
+  .card-main { flex: 1; min-width: 0; }
   .card .top { display: flex; align-items: center; gap: 4px; }
-  .card .top svg { width: 19px; height: 19px; flex: none; }
   .card .region { font-size: 8px; font-weight: 900; letter-spacing: 0.6px; color: #5a5348; }
   .card .num {
     width: 15px; height: 15px; flex: none; background: #141414; color: #fff;
@@ -75,8 +78,8 @@
   .pill.confirmed { background: #15803d; }
   .pill.reported { background: #b45309; }
   .pill.claim { background: #b91c1c; }
-  .card h2 { font-size: 14.5px; line-height: 1.1; margin-top: 4px; }
-  .card p { font-size: 11.5px; line-height: 1.26; color: #33302a; margin-top: 3px; }
+  .card h2 { font-size: 13.5px; line-height: 1.1; margin-top: 4px; }
+  .card p { font-size: 11px; line-height: 1.22; color: #33302a; margin-top: 3px; }
   .card .src { font-size: 9.5px; color: #6b6b6b; margin-top: 2px; }
   .card.c-blue { border-top-color: #1d4ed8; }
   .card.c-red { border-top-color: #b91c1c; }
@@ -239,112 +242,136 @@
 
   <div class="cards">
     <div class="card c-blue">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><path d="M4 34 L14 14 L20 26 L27 10 L40 34 Z" fill="#1d4ed8"/><path d="M14 14 L17 19 L20 16 L23 20 L27 10 L30 15 L33 12 L40 34 L4 34 Z" fill="#ffffff" opacity="0.85"/><path d="M6 38 h32" stroke="#1d4ed8" stroke-width="2.4"/></svg>
-        <span class="num">2</span><span class="region">NEPAL &middot; ASIA</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#dcebf5"/><circle cx="38" cy="10" r="4" fill="#f59e0b"/><polygon points="0,48 12,18 20,32 28,10 36,28 48,48" fill="#5b7fa3"/><polygon points="12,18 16,25 8,25" fill="#ffffff"/><polygon points="28,10 32,18 24,18" fill="#ffffff"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">2</span><span class="region">NEPAL &middot; ASIA</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>NEPAL: 5,366 DEAD</h2>
+        <p>3,915 missing declared dead from the August glacial flood. Toll now 5,366.</p>
+        <div class="src">BBC &middot; AFP</div>
       </div>
-      <h2>NEPAL: 5,366 DEAD</h2>
-      <p>3,915 missing declared dead from the August glacial flood. Toll now 5,366.</p>
-      <div class="src">BBC &middot; AFP</div>
     </div>
     <div class="card c-red">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><rect x="8" y="5" width="2.6" height="34" fill="#5a5348"/><rect x="10.6" y="6" width="28" height="20" fill="#ffffff" stroke="#141414" stroke-width="1.2"/><rect x="10.6" y="6" width="28" height="6.7" fill="#024fa2"/><rect x="10.6" y="19.3" width="28" height="6.7" fill="#ed1c27"/><path d="M24.6 11 l1.2 2.6 2.8.3 -2.1 1.9.6 2.8 -2.5-1.4 -2.5 1.4.6-2.8 -2.1-1.9 2.8-.3 Z" fill="#ed1c27"/></svg>
-        <span class="num">3</span><span class="region">CHINA &middot; N. KOREA</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#fde8e8"/><rect x="8" y="26" width="32" height="14" fill="#b91c1c"/><polygon points="6,26 42,26 38,18 10,18" fill="#f59e0b"/><polygon points="12,18 36,18 32,12 16,12" fill="#f59e0b"/><rect x="22" y="32" width="4" height="8" fill="#7f1d1d"/><rect x="12" y="28" width="2" height="12" fill="#ffffff"/><rect x="34" y="28" width="2" height="12" fill="#ffffff"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">3</span><span class="region">CHINA &middot; N. KOREA</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>KIM IN BEIJING</h2>
+        <p>First state visit by a North Korean leader in 44 years ends after talks with Xi.</p>
+        <div class="src">CNN &middot; CSIS</div>
       </div>
-      <h2>KIM IN BEIJING</h2>
-      <p>First state visit by a North Korean leader in 44 years ends after talks with Xi.</p>
-      <div class="src">CNN &middot; CSIS</div>
     </div>
     <div class="card c-orange">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="#cfe8d8"/><rect x="19" y="8" width="6" height="20" rx="3" fill="#ffffff" stroke="#d97706" stroke-width="2"/><circle cx="22" cy="32" r="6" fill="#ff7a1a"/><rect x="21" y="16" width="2" height="12" fill="#d97706"/></svg>
-        <span class="num">4</span><span class="region">CLIMATE &middot; GLOBAL</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#fef3c7"/><circle cx="36" cy="12" r="5" fill="#f59e0b"/><rect x="20" y="8" width="8" height="24" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/><circle cx="24" cy="36" r="7" fill="#ef4444"/><rect x="22.5" y="18" width="3" height="16" fill="#ef4444"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">4</span><span class="region">CLIMATE &middot; GLOBAL</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>NOVEMBER: +2.05&deg;C</h2>
+        <p>First month ever past 2&deg;C above pre-industrial &mdash; the hottest month on record.</p>
+        <div class="src">Copernicus &middot; AP</div>
       </div>
-      <h2>NOVEMBER: +2.05&deg;C</h2>
-      <p>First month ever past 2&deg;C above pre-industrial &mdash; the hottest month on record.</p>
-      <div class="src">Copernicus &middot; AP</div>
     </div>
     <div class="card c-green">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><rect x="12" y="12" width="20" height="20" fill="#15803d"/><rect x="17" y="17" width="10" height="10" fill="#ffffff"/><rect x="15" y="4" width="3" height="6" fill="#15803d"/><rect x="20.5" y="4" width="3" height="6" fill="#15803d"/><rect x="26" y="4" width="3" height="6" fill="#15803d"/><rect x="15" y="34" width="3" height="6" fill="#15803d"/><rect x="20.5" y="34" width="3" height="6" fill="#15803d"/><rect x="26" y="34" width="3" height="6" fill="#15803d"/><rect x="4" y="15" width="6" height="3" fill="#15803d"/><rect x="4" y="20.5" width="6" height="3" fill="#15803d"/><rect x="4" y="26" width="6" height="3" fill="#15803d"/><rect x="34" y="15" width="6" height="3" fill="#15803d"/><rect x="34" y="20.5" width="6" height="3" fill="#15803d"/><rect x="34" y="26" width="6" height="3" fill="#15803d"/></svg>
-        <span class="num">5</span><span class="region">US &middot; TECH</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#dcfce7"/><rect x="14" y="14" width="20" height="20" fill="#14532d"/><rect x="19" y="19" width="10" height="10" fill="#dcfce7"/><g fill="#14532d"><rect x="18" y="8" width="3" height="6"/><rect x="27" y="8" width="3" height="6"/><rect x="18" y="34" width="3" height="6"/><rect x="27" y="34" width="3" height="6"/><rect x="8" y="18" width="6" height="3"/><rect x="8" y="27" width="6" height="3"/><rect x="34" y="18" width="6" height="3"/><rect x="34" y="27" width="6" height="3"/></g></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">5</span><span class="region">US &middot; TECH</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>CHIPS TO CHINA</h2>
+        <p>Huang tells the Senate some AI chips reached China. Lutnick to testify Dec 17.</p>
+        <div class="src">Reuters</div>
       </div>
-      <h2>CHIPS TO CHINA</h2>
-      <p>Huang tells the Senate some AI chips reached China. Lutnick to testify Dec 17.</p>
-      <div class="src">Reuters</div>
     </div>
     <div class="card c-purple">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><rect x="8" y="30" width="28" height="4" fill="#7e22ce"/><rect x="12" y="24" width="3" height="6" fill="#7e22ce"/><rect x="18.5" y="24" width="3" height="6" fill="#7e22ce"/><rect x="25" y="24" width="3" height="6" fill="#7e22ce"/><rect x="31" y="24" width="3" height="6" fill="#7e22ce"/><path d="M10 24 A12 12 0 0 1 34 24 Z" fill="#7e22ce"/><rect x="21" y="8" width="2" height="6" fill="#7e22ce"/><circle cx="22" cy="7" r="1.6" fill="#7e22ce"/></svg>
-        <span class="num">6</span><span class="region">US &middot; POLITICS</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#ede9fe"/><path d="M12 30 A12 12 0 0 1 36 30 Z" fill="#7e22ce"/><rect x="10" y="30" width="28" height="8" fill="#7e22ce"/><rect x="23" y="10" width="2" height="8" fill="#7e22ce"/><polygon points="25,10 31,12 25,14" fill="#ef4444"/><g fill="#ffffff"><rect x="14" y="31" width="2" height="7"/><rect x="20" y="31" width="2" height="7"/><rect x="26" y="31" width="2" height="7"/><rect x="32" y="31" width="2" height="7"/></g></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">6</span><span class="region">US &middot; POLITICS</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>EPSTEIN BILL</h2>
+        <p>Unanimous in the Senate; now on Trump&rsquo;s desk. White House won&rsquo;t say if he signs.</p>
+        <div class="src">CNN &middot; Senate</div>
       </div>
-      <h2>EPSTEIN BILL</h2>
-      <p>Unanimous in the Senate; now on Trump&rsquo;s desk. White House won&rsquo;t say if he signs.</p>
-      <div class="src">CNN &middot; Senate</div>
     </div>
     <div class="card c-teal">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><rect x="8" y="5" width="2.6" height="34" fill="#5a5348"/><rect x="10.6" y="6" width="28" height="20" fill="#ffffff" stroke="#141414" stroke-width="1.2"/><rect x="10.6" y="6" width="28" height="6.7" fill="#ff9933"/><rect x="10.6" y="19.3" width="28" height="6.7" fill="#138808"/><circle cx="24.6" cy="16" r="3.4" fill="none" stroke="#000080" stroke-width="1.2"/></svg>
-        <span class="num">7</span><span class="region">INDIA &middot; S. ASIA</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#ccfbf1"/><rect x="6" y="28" width="36" height="10" fill="#0f766e"/><path d="M20 28 A4 4 0 0 1 28 28 Z" fill="#0f766e"/><rect x="23" y="16" width="2" height="8" fill="#0f766e"/><polygon points="25,16 31,18 25,20" fill="#ff9933"/><g fill="#ffffff"><rect x="10" y="30" width="2" height="8"/><rect x="18" y="30" width="2" height="8"/><rect x="28" y="30" width="2" height="8"/><rect x="36" y="30" width="2" height="8"/></g></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">7</span><span class="region">INDIA &middot; S. ASIA</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>INDIA: SEATS +50%</h2>
+        <p>Parliament passes delimitation; a third of seats reserved for women from 2029.</p>
+        <div class="src">Hindu BusinessLine</div>
       </div>
-      <h2>INDIA: SEATS +50%</h2>
-      <p>Parliament passes delimitation; a third of seats reserved for women from 2029.</p>
-      <div class="src">Hindu BusinessLine</div>
     </div>
     <div class="card c-gray">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><g fill="#6b6b6b"><rect x="21" y="5" width="2" height="28"/><rect x="8" y="11" width="28" height="2"/><path d="M8 13 L3 23 L13 23 Z"/><path d="M36 13 L31 23 L41 23 Z"/><rect x="14" y="33" width="16" height="3"/></g></svg>
-        <span class="num">8</span><span class="region">THE HAGUE &middot; ICC</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#e5e7eb"/><polygon points="8,22 40,22 24,12" fill="#4b5563"/><rect x="8" y="22" width="32" height="16" fill="#4b5563"/><g fill="#ffffff"><rect x="12" y="24" width="3" height="14"/><rect x="20" y="24" width="3" height="14"/><rect x="28" y="24" width="3" height="14"/><rect x="35" y="24" width="3" height="14"/></g><rect x="6" y="38" width="36" height="3" fill="#374151"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">8</span><span class="region">THE HAGUE &middot; ICC</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>RESSA AT THE ICC</h2>
+        <p>Nobel laureate faces judges&rsquo; questions at Duterte&rsquo;s trial in The Hague.</p>
+        <div class="src">Asiatoday</div>
       </div>
-      <h2>RESSA AT THE ICC</h2>
-      <p>Nobel laureate faces judges&rsquo; questions at Duterte&rsquo;s trial in The Hague.</p>
-      <div class="src">Asiatoday</div>
     </div>
     <div class="card c-brown">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><path d="M22 3 L27 14 L27 28 L17 28 L17 14 Z" fill="#92400e"/><path d="M19 28 L22 37 L25 28 Z" fill="#ff7a1a"/><rect x="14" y="14" width="3" height="8" fill="#92400e"/><rect x="27" y="14" width="3" height="8" fill="#92400e"/></svg>
-        <span class="num">9</span><span class="region">RIYADH &middot; MIDEAST</span><span class="pill reported">REPORTED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#fef2f2"/><g fill="#78350f"><rect x="6" y="32" width="6" height="12"/><rect x="14" y="28" width="6" height="16"/><rect x="22" y="34" width="6" height="10"/><rect x="30" y="30" width="6" height="14"/></g><polygon points="34,6 40,14 36,20 30,12" fill="#dc2626"/><line x1="32" y1="20" x2="24" y2="30" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 2"/><circle cx="40" cy="7" r="2" fill="#f59e0b"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">9</span><span class="region">RIYADH &middot; MIDEAST</span><span class="pill reported">REPORTED</span>
+        </div>
+        <h2>HOUTHI MISSILE</h2>
+        <p>Debris wounds 4 in Riyadh after air defences intercept a missile.</p>
+        <div class="src">Al Jazeera</div>
       </div>
-      <h2>HOUTHI MISSILE</h2>
-      <p>Debris wounds 4 in Riyadh after air defences intercept a missile.</p>
-      <div class="src">Al Jazeera</div>
     </div>
     <div class="card c-blue">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><path d="M22 5 L22 24 L35 24 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/><path d="M5 26 L39 26 L35 35 L9 35 Z" fill="#1d4ed8"/><rect x="20.5" y="5" width="2" height="21" fill="#1d4ed8"/></svg>
-        <span class="num">10</span><span class="region">MAURITANIA &middot; AFRICA</span><span class="pill reported">REPORTED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#dbeafe"/><path d="M14 34 L34 34 L30 42 L18 42 Z" fill="#1d4ed8"/><polygon points="24,10 24,32 34,32" fill="#ffffff"/><rect x="23" y="10" width="1.5" height="24" fill="#1d4ed8"/><g fill="none" stroke="#3b82f6" stroke-width="2"><path d="M6 44 q3 -3 6 0 t6 0 t6 0 t6 0 t6 0 t6 0"/><path d="M10 40 q3 -3 6 0 t6 0 t6 0"/></g></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">10</span><span class="region">MAURITANIA</span><span class="pill reported">REPORTED</span>
+        </div>
+        <h2>BOAT SINKS: 100+ DEAD</h2>
+        <p>More than 100 feared dead as a migrant boat sinks off Mauritania.</p>
+        <div class="src">OneTurn</div>
       </div>
-      <h2>BOAT SINKS: 100+ DEAD</h2>
-      <p>More than 100 feared dead as a migrant boat sinks off Mauritania.</p>
-      <div class="src">OneTurn</div>
     </div>
     <div class="card c-red">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><g fill="#6b6b6b"><ellipse cx="16" cy="18" rx="9" ry="6"/><ellipse cx="26" cy="15" rx="10" ry="7"/><ellipse cx="32" cy="20" rx="7" ry="5"/></g><g stroke="#1d4ed8" stroke-width="2"><line x1="14" y1="28" x2="12" y2="34"/><line x1="22" y1="28" x2="20" y2="34"/><line x1="30" y1="28" x2="28" y2="34"/></g></svg>
-        <span class="num">11</span><span class="region">GAZA &middot; MIDEAST</span><span class="pill reported">REPORTED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#fee2e2"/><g fill="#9ca3af"><ellipse cx="18" cy="16" rx="9" ry="6"/><ellipse cx="28" cy="13" rx="10" ry="7"/><ellipse cx="34" cy="18" rx="7" ry="5"/></g><g stroke="#3b82f6" stroke-width="2"><line x1="16" y1="24" x2="14" y2="30"/><line x1="24" y1="24" x2="22" y2="30"/><line x1="32" y1="24" x2="30" y2="30"/></g><polygon points="14,44 24,32 34,44" fill="#ea580c"/><polygon points="24,32 24,44 20,44" fill="#9a3412"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">11</span><span class="region">GAZA &middot; MIDEAST</span><span class="pill reported">REPORTED</span>
+        </div>
+        <h2>GAZA STORM</h2>
+        <p>Storm floods 20,000 shelters for displaced Palestinians.</p>
+        <div class="src">Gaza govt</div>
       </div>
-      <h2>GAZA STORM</h2>
-      <p>Storm floods 20,000 shelters for displaced Palestinians.</p>
-      <div class="src">Gaza govt</div>
     </div>
     <div class="card c-orange">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><rect x="12" y="6" width="20" height="30" rx="3" fill="#d97706"/><rect x="12" y="13" width="20" height="3" fill="#92400e"/><rect x="12" y="25" width="20" height="3" fill="#92400e"/></svg>
-        <span class="num">12</span><span class="region">OIL &middot; MARKETS</span><span class="pill confirmed">CONFIRMED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#ffedd5"/><rect x="12" y="14" width="20" height="28" rx="3" fill="#92400e"/><rect x="12" y="21" width="20" height="3" fill="#78350f"/><rect x="12" y="32" width="20" height="3" fill="#78350f"/><g stroke="#15803d" stroke-width="2.5" fill="none"><path d="M34 22 L42 12"/><path d="M37 12 L42 12 L42 17"/></g></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">12</span><span class="region">OIL &middot; MARKETS</span><span class="pill confirmed">CONFIRMED</span>
+        </div>
+        <h2>BRENT $95.53</h2>
+        <p>Oil rises a third day as Gulf tanker attacks lift supply fears.</p>
+        <div class="src">Reuters</div>
       </div>
-      <h2>BRENT $95.53</h2>
-      <p>Oil rises a third day as Gulf tanker attacks lift supply fears.</p>
-      <div class="src">Reuters</div>
     </div>
     <div class="card c-green">
-      <div class="top">
-        <svg viewBox="0 0 44 44"><path d="M6 26 L10 17 L16 13 L28 13 L34 17 L38 26 Z" fill="#15803d"/><rect x="13" y="16" width="6" height="5" fill="#cfe8d8"/><rect x="22" y="16" width="6" height="5" fill="#cfe8d8"/><circle cx="14" cy="28" r="3.4" fill="#141414"/><circle cx="30" cy="28" r="3.4" fill="#141414"/></svg>
-        <span class="num">13</span><span class="region">GERMANY &middot; INDUSTRY</span><span class="pill reported">REPORTED</span>
+      <div class="scene-thumb"><svg viewBox="0 0 48 48"><rect width="48" height="48" fill="#dcfce7"/><path d="M8 32 L12 22 L18 18 L30 18 L36 22 L40 32 Z" fill="#15803d"/><rect x="15" y="20" width="6" height="5" fill="#bbf7d0"/><rect x="24" y="20" width="6" height="5" fill="#bbf7d0"/><circle cx="16" cy="31" r="4" fill="#1f2937"/><circle cx="32" cy="31" r="4" fill="#1f2937"/><circle cx="16" cy="31" r="1.5" fill="#9ca3af"/><circle cx="32" cy="31" r="1.5" fill="#9ca3af"/><rect x="6" y="36" width="36" height="2" fill="#9ca3af"/></svg></div>
+      <div class="card-main">
+        <div class="top">
+          <span class="num">13</span><span class="region">GERMANY</span><span class="pill reported">REPORTED</span>
+        </div>
+        <h2>FORD LEAVES COLOGNE</h2>
+        <p>Ends vehicle production at its Cologne plant in June 2028.</p>
+        <div class="src">NDR &middot; WDR &middot; SZ</div>
       </div>
-      <h2>FORD LEAVES COLOGNE</h2>
-      <p>Ends vehicle production at its Cologne plant in June 2028.</p>
-      <div class="src">NDR &middot; WDR &middot; SZ</div>
     </div>
   </div>
 

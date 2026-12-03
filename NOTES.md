@@ -98,6 +98,17 @@ bill (unverified timing) — the image carries no date-risky story.
   Reworded to "Unanimous in the Senate; now on Trump's desk."
   Everything else (map, hero, cards, briefs, date check) was
   re-checked and matches the winners' format. PNG 353,200 bytes.
+- **v10 (card scenes)** — the user said "perbaiki dulu" after the
+  last remaining gap was named (icons vs the winners' drawn scenes).
+  Each card now has a 48px drawn scene on the left (mountains,
+  palace, thermometer, chip, Capitol dome, parliament, courthouse,
+  missile + skyline, boat on waves, storm + tent, oil barrel with a
+  rising arrow, car) and the text in a narrower column on the right.
+  Body font 11.5→11px and headline 14→13.5px so the 3-line bodies
+  and the Ford headline still fit on one line; the two longest region
+  labels shortened (MAURITANIA · AFRICA → MAURITANIA,
+  GERMANY · INDUSTRY → GERMANY) after they wrapped. PNG 354,734
+  bytes.
 
 ## Entry program
 

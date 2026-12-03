@@ -21,11 +21,13 @@ Layout (top to bottom):
     they read at the poster's size. Beside the hero, a world map
     (WHERE IT HAPPENED) pins stories 1-13 to their places, with a
     key; the Global story (4) is pinned in the open Atlantic.
-  * Twelve numbered story cards (2-13), each with a region label, a
-    status pill (CONFIRMED / REPORTED) and its outlet: Nepal (5,366
-    dead), Kim in Beijing, November +2.05C, chips to China, Epstein
-    bill, India seats +50%, Ressa at the ICC, Houthi missile, boat
-    sinks off Mauritania, Gaza storm, Brent $95.53, Ford leaves
+  * Twelve numbered story cards (2-13), each with a 48px drawn scene
+    (mountains, palace, thermometer, chip, Capitol dome, parliament,
+    courthouse, missile, boat, storm tent, oil barrel, car), a region
+    label, a status pill (CONFIRMED / REPORTED) and its outlet: Nepal
+    (5,366 dead), Kim in Beijing, November +2.05C, chips to China,
+    Epstein bill, India seats +50%, Ressa at the ICC, Houthi missile,
+    boat sinks off Mauritania, Gaza storm, Brent $95.53, Ford leaves
     Cologne.
   * Also on Thursday 3 December — 32 more dated stories, each with
     its source, numbered 14-45 in three columns: NATO split, Kharkiv
@@ -54,7 +56,7 @@ vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 353,200 bytes, under the 1 MiB cap.
+bytes. The PNG is 354,734 bytes, under the 1 MiB cap.
 """
 
 import os
