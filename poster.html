@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3 December 2026 — The World in One Day</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1024px; height: 1024px; overflow: hidden;
+    background: #f6f1e5; color: #141414;
+    font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+    border: 3px solid #141414;
+    padding: 22px 26px 18px 26px;
+  }
+  /* ---------- masthead ---------- */
+  .masthead { text-align: center; }
+  .kicker {
+    font-size: 19px; letter-spacing: 7px; font-weight: 700; color: #5a5348;
+  }
+  .dateline {
+    font-family: Georgia, "Times New Roman", "Liberation Serif", serif;
+    font-size: 66px; font-weight: 900; line-height: 1.05; letter-spacing: 1px;
+  }
+  .subline {
+    font-size: 16px; letter-spacing: 3px; font-weight: 700; color: #5a5348;
+    margin-top: 4px;
+  }
+  .rule-double { border-top: 3px solid #141414; border-bottom: 1px solid #141414; height: 5px; margin-top: 10px; }
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative; height: 412px; margin-top: 12px; overflow: hidden;
+    background: #141a26;
+  }
+  .hero svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hero .shade {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 240px;
+    background: linear-gradient(to bottom, rgba(8,10,16,0), rgba(8,10,16,0.92));
+  }
+  .hero .text { position: absolute; left: 26px; right: 26px; bottom: 20px; }
+  .hero .tag {
+    display: inline-block; background: #b91c1c; color: #fff;
+    font-size: 17px; font-weight: 800; letter-spacing: 2.5px; padding: 5px 10px;
+  }
+  .hero h1 {
+    font-family: Georgia, "Times New Roman", "Liberation Serif", serif;
+    font-size: 78px; font-weight: 900; color: #fff; line-height: 1.0; margin-top: 10px;
+  }
+  .hero p {
+    font-size: 22px; line-height: 1.35; color: #f2ede0; margin-top: 8px; max-width: 900px;
+  }
+  .hero p b { color: #ffb454; }
+  /* ---------- grid ---------- */
+  .grid {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 12px;
+  }
+  .cell {
+    background: #fffdf6; border-top: 4px solid #141414; padding: 12px 13px 10px 13px;
+    height: 180px;
+  }
+  .cell .head { display: flex; align-items: center; gap: 9px; }
+  .cell .head svg { flex: 0 0 44px; width: 44px; height: 44px; }
+  .cell h2 { font-size: 21px; font-weight: 900; letter-spacing: 0.2px; line-height: 1.05; }
+  .cell p { font-size: 18.5px; line-height: 1.32; color: #33302a; margin-top: 8px; }
+  .cell.c-blue { border-top-color: #2f6fb2; }
+  .cell.c-red { border-top-color: #b91c1c; }
+  .cell.c-orange { border-top-color: #d97a1f; }
+  .cell.c-green { border-top-color: #2e7d4f; }
+  .cell.c-purple { border-top-color: #5b4a8a; }
+  .cell.c-gray { border-top-color: #6b6b6b; }
+  .cell ul { list-style: none; margin-top: 7px; }
+  .cell ul li { font-size: 16.5px; line-height: 1.3; color: #33302a; padding-left: 14px; position: relative; margin-bottom: 5px; }
+  .cell ul li::before { content: "•"; position: absolute; left: 0; color: #b91c1c; font-weight: 900; }
+  /* ---------- footer ---------- */
+  .footer {
+    margin-top: 12px; border-top: 1px solid #141414; padding-top: 8px;
+    text-align: center; font-size: 15px; letter-spacing: 2.5px; font-weight: 700; color: #5a5348;
+  }
+</style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="kicker">THE WORLD IN ONE DAY</div>
+    <div class="dateline">3 DECEMBER 2026</div>
+    <div class="subline">THURSDAY &nbsp;·&nbsp; THE DAY&rsquo;S WORLD NEWS IN ONE IMAGE</div>
+    <div class="rule-double"></div>
+  </div>
+
+  <div class="hero">
+    <svg class="scene" viewBox="0 0 968 412" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2b3a52"/>
+          <stop offset="0.55" stop-color="#1c2536"/>
+          <stop offset="1" stop-color="#121826"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#ff7a1a" stop-opacity="0.85"/>
+          <stop offset="0.5" stop-color="#e8590c" stop-opacity="0.35"/>
+          <stop offset="1" stop-color="#e8590c" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#080a10" stop-opacity="0"/>
+          <stop offset="1" stop-color="#080a10" stop-opacity="0.9"/>
+        </linearGradient>
+      </defs>
+      <rect width="968" height="412" fill="url(#sky)"/>
+      <!-- stars -->
+      <g fill="#ffffff" opacity="0.55">
+        <circle cx="60" cy="40" r="1.6"/><circle cx="180" cy="24" r="1.2"/><circle cx="300" cy="55" r="1.5"/>
+        <circle cx="430" cy="30" r="1.2"/><circle cx="560" cy="48" r="1.6"/><circle cx="700" cy="26" r="1.2"/>
+        <circle cx="830" cy="44" r="1.5"/><circle cx="920" cy="70" r="1.2"/><circle cx="120" cy="90" r="1.1"/>
+        <circle cx="760" cy="95" r="1.1"/><circle cx="500" cy="80" r="1.1"/>
+      </g>
+      <!-- distant skyline -->
+      <g fill="#232d40">
+        <rect x="0" y="250" width="70" height="162"/><rect x="78" y="220" width="55" height="192"/>
+        <rect x="140" y="262" width="80" height="150"/><rect x="228" y="205" width="48" height="207"/>
+        <rect x="620" y="240" width="66" height="172"/><rect x="694" y="212" width="52" height="200"/>
+        <rect x="754" y="255" width="80" height="157"/><rect x="842" y="228" width="56" height="184"/>
+        <rect x="906" y="258" width="62" height="154"/>
+      </g>
+      <!-- smoke columns rising from rooftops -->
+      <g fill="none" stroke="#9aa4b5" stroke-linecap="round" opacity="0.32">
+        <path d="M 200 268 C 186 238, 214 222, 198 192 C 184 166, 206 148, 196 122" stroke-width="22"/>
+        <path d="M 668 254 C 656 228, 680 212, 666 186 C 654 164, 672 148, 664 126" stroke-width="20"/>
+      </g>
+      <!-- drones -->
+      <g fill="#05070b">
+        <circle cx="420" cy="90" r="4"/><circle cx="480" cy="65" r="3.4"/><circle cx="380" cy="130" r="3"/>
+      </g>
+      <g stroke="#05070b" stroke-width="1.6" opacity="0.7">
+        <line x1="404" y1="96" x2="388" y2="102"/><line x1="466" y1="70" x2="452" y2="76"/>
+      </g>
+      <!-- near skyline -->
+      <g fill="#0b0e15">
+        <rect x="0" y="300" width="96" height="112"/>
+        <rect x="104" y="270" width="70" height="142"/>
+        <rect x="182" y="310" width="60" height="102"/>
+        <rect x="250" y="240" width="64" height="172"/>
+        <rect x="322" y="290" width="58" height="122"/>
+        <rect x="388" y="320" width="90" height="92"/>
+        <rect x="486" y="280" width="62" height="132"/>
+        <rect x="556" y="310" width="70" height="102"/>
+        <rect x="634" y="255" width="58" height="157"/>
+        <rect x="700" y="300" width="80" height="112"/>
+        <rect x="788" y="272" width="64" height="140"/>
+        <rect x="860" y="305" width="108" height="107"/>
+      </g>
+      <!-- domed opera house -->
+      <g fill="#2a3648">
+        <path d="M 250 240 L 250 205 A 32 32 0 0 1 314 205 L 314 240 Z"/>
+        <rect x="278" y="185" width="8" height="22"/>
+      </g>
+      <!-- lit windows -->
+      <g fill="#ffd166" opacity="0.85">
+        <rect x="20" y="318" width="7" height="9"/><rect x="44" y="340" width="7" height="9"/>
+        <rect x="120" y="290" width="7" height="9"/><rect x="142" y="322" width="7" height="9"/>
+        <rect x="262" y="262" width="7" height="9"/><rect x="288" y="292" width="7" height="9"/>
+        <rect x="500" y="300" width="7" height="9"/><rect x="524" y="332" width="7" height="9"/>
+        <rect x="648" y="276" width="7" height="9"/><rect x="668" y="308" width="7" height="9"/>
+        <rect x="800" y="292" width="7" height="9"/><rect x="824" y="324" width="7" height="9"/>
+        <rect x="880" y="322" width="7" height="9"/><rect x="912" y="344" width="7" height="9"/>
+        <rect x="120" y="278" width="7" height="9"/><rect x="500" y="288" width="7" height="9"/>
+        <rect x="648" y="264" width="7" height="9"/><rect x="262" y="250" width="7" height="9"/>
+      </g>
+      <!-- fire: on the domed opera house (left) and a rooftop (right) -->
+      <circle cx="282" cy="188" r="58" fill="url(#glow)"/>
+      <circle cx="663" cy="238" r="56" fill="url(#glow)"/>
+      <g fill="#ff7a1a">
+        <path d="M 262 206 L 270 162 L 279 188 L 288 156 L 296 184 L 302 206 Z"/>
+        <path d="M 642 256 L 652 210 L 662 240 L 672 206 L 682 236 L 688 256 Z"/>
+      </g>
+      <g fill="#ffd166">
+        <path d="M 270 206 L 277 176 L 284 194 L 291 206 Z"/>
+        <path d="M 652 256 L 661 226 L 670 248 L 677 256 Z"/>
+      </g>
+      <rect width="968" height="412" fill="url(#fade)"/>
+    </svg>
+    <div class="shade"></div>
+    <div class="text">
+      <span class="tag">UKRAINE &middot; NATO MEETS IN BRUSSELS</span>
+      <h1>KYIV UNDER FIRE</h1>
+      <p>Russian strikes kill <b>at least 24 across Ukraine &mdash; 10 in the capital</b> &mdash; as the German embassy and the National Opera are hit. Rubio warns the war could &ldquo;metastasize&rdquo;.</p>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="cell c-blue">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><polygon points="4,36 16,12 24,26 30,16 40,36" fill="#3d5a80"/><polygon points="12,18 16,12 20,18 16,20" fill="#ffffff"/><polygon points="27,21 30,16 33,21 30,22.5" fill="#ffffff"/><path d="M2 38 Q 12 33 22 38 T 42 38 L 42 44 L 2 44 Z" fill="#4a90d9"/></svg>
+        <h2>NEPAL: 5,366 DEAD</h2>
+      </div>
+      <p>3,915 missing declared dead from the August glacial flood. Toll now 5,366.</p>
+    </div>
+    <div class="cell c-red">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><rect x="8" y="6" width="3" height="34" fill="#5a5348"/><rect x="11" y="6" width="22" height="14" fill="#b91c1c"/><polygon points="17,10 18.2,13 21.4,13 18.8,15 19.7,18 17,16.2 14.3,18 15.2,15 12.6,13 15.8,13" fill="#ffd166"/><rect x="30" y="10" width="3" height="30" fill="#5a5348"/><rect x="33" y="10" width="8" height="6" fill="#2f6fb2"/><rect x="33" y="16" width="8" height="6" fill="#b91c1c"/></svg>
+        <h2>KIM IN BEIJING</h2>
+      </div>
+      <p>First state visit by a North Korean leader in 44 years ends after talks with Xi.</p>
+    </div>
+    <div class="cell c-orange">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="#bfe3f0"/><path d="M8 28 Q 14 20 20 26 Q 26 30 34 24 L 36 28 Q 30 36 22 36 Q 12 36 8 28" fill="#2e7d4f"/><rect x="29" y="4" width="7" height="26" rx="3.5" fill="#ffffff" stroke="#141414" stroke-width="1.6"/><circle cx="32.5" cy="34" r="6" fill="#d97a1f" stroke="#141414" stroke-width="1.6"/><rect x="30.8" y="8" width="3.4" height="12" fill="#d97a1f"/></svg>
+        <h2>NOVEMBER: +2.05&deg;C</h2>
+      </div>
+      <p>First month ever past 2&deg;C above pre-industrial &mdash; the hottest month on record.</p>
+    </div>
+    <div class="cell c-green">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><rect x="12" y="12" width="20" height="20" rx="2" fill="#1f2a1f"/><rect x="17" y="17" width="10" height="10" fill="#3ddc84"/><g stroke="#1f2a1f" stroke-width="2.4"><line x1="14" y1="4" x2="14" y2="12"/><line x1="22" y1="4" x2="22" y2="12"/><line x1="30" y1="4" x2="30" y2="12"/><line x1="14" y1="32" x2="14" y2="40"/><line x1="22" y1="32" x2="22" y2="40"/><line x1="30" y1="32" x2="30" y2="40"/><line x1="4" y1="14" x2="12" y2="14"/><line x1="4" y1="22" x2="12" y2="22"/><line x1="4" y1="30" x2="30" y2="30"/><line x1="32" y1="14" x2="40" y2="14"/><line x1="32" y1="22" x2="40" y2="22"/><line x1="32" y1="30" x2="40" y2="30"/></g></svg>
+        <h2>CHIPS TO CHINA</h2>
+      </div>
+      <p>Nvidia&rsquo;s Huang tells the Senate some AI chips reached China. Lutnick to testify Dec 17.</p>
+    </div>
+    <div class="cell c-purple">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><path d="M 10 18 A 12 12 0 0 1 34 18 Z" fill="#5b4a8a"/><rect x="21" y="4" width="2" height="5" fill="#5b4a8a"/><rect x="8" y="18" width="28" height="3" fill="#5b4a8a"/><rect x="11" y="21" width="3" height="10" fill="#5b4a8a"/><rect x="20.5" y="21" width="3" height="10" fill="#5b4a8a"/><rect x="30" y="21" width="3" height="10" fill="#5b4a8a"/><rect x="8" y="31" width="28" height="3" fill="#5b4a8a"/><rect x="28" y="34" width="14" height="9" fill="#ffffff" stroke="#141414" stroke-width="1.4"/><rect x="30" y="36.4" width="10" height="1.8" fill="#141414"/><rect x="30" y="39.4" width="10" height="1.8" fill="#141414"/></svg>
+        <h2>EPSTEIN BILL</h2>
+      </div>
+      <p>Senate passes it unanimously; now on Trump&rsquo;s desk. White House won&rsquo;t say if he signs.</p>
+    </div>
+    <div class="cell c-gray">
+      <div class="head">
+        <svg viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" rx="3" fill="#ffffff" stroke="#141414" stroke-width="1.8"/><line x1="14" y1="15" x2="30" y2="15" stroke="#141414" stroke-width="2"/><line x1="14" y1="22" x2="30" y2="22" stroke="#141414" stroke-width="2"/><line x1="14" y1="29" x2="24" y2="29" stroke="#141414" stroke-width="2"/></svg>
+        <h2>MORE FROM THE DAY</h2>
+      </div>
+      <ul>
+        <li>NATO split on shooting down missiles over Ukraine.</li>
+        <li>Kharkiv bus station strike kills 6.</li>
+        <li>Kim tours Tianjin on his final day.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">THURSDAY 3 DECEMBER 2026 &nbsp;&middot;&nbsp; THE WORLD IN ONE DAY</div>
+</body>
+</html>
