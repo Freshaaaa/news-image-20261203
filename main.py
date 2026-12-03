@@ -17,9 +17,16 @@ Layout (top to bottom):
     NOVEMBER +2.05C (first month ever past 2C above pre-industrial);
     CHIPS TO CHINA (Nvidia's Huang tells the Senate some AI chips
     reached China; Lutnick to testify Dec 17); EPSTEIN BILL (Senate
-    passes it unanimously; now on Trump's desk); MORE FROM THE DAY
-    (NATO split on shooting down missiles, Kharkiv bus station strike
-    kills 6, Kim tours Tianjin).
+    passes it unanimously; now on Trump's desk); INDIA: SEATS +50%
+    (Parliament passes delimitation; a third of seats reserved for
+    women from 2029).
+  * The Day in Brief — eight one-liners: NATO split on shooting down
+    missiles over Ukraine; Kharkiv bus station strike kills 6; Kim
+    tours Tianjin; Houthi missile debris wounds 4 in Riyadh; 100+
+    feared dead as a migrant boat sinks off Mauritania; storm floods
+    20,000 shelters in Gaza; Ressa faces judges' questions at
+    Duterte's ICC trial; Gambia votes with marbles in Saturday's
+    election.
   * Footer repeating the date.
 
 Every fact on the image was checked against reporting published on
@@ -31,7 +38,7 @@ vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 192,765 bytes, under the 1 MiB cap.
+bytes. The PNG is 218,221 bytes, under the 1 MiB cap.
 """
 
 import os

@@ -19,7 +19,7 @@
   }
   .dateline {
     font-family: Georgia, "Times New Roman", "Liberation Serif", serif;
-    font-size: 66px; font-weight: 900; line-height: 1.05; letter-spacing: 1px;
+    font-size: 60px; font-weight: 900; line-height: 1.05; letter-spacing: 1px;
   }
   .subline {
     font-size: 16px; letter-spacing: 3px; font-weight: 700; color: #5a5348;
@@ -28,7 +28,7 @@
   .rule-double { border-top: 3px solid #141414; border-bottom: 1px solid #141414; height: 5px; margin-top: 10px; }
   /* ---------- hero ---------- */
   .hero {
-    position: relative; height: 412px; margin-top: 12px; overflow: hidden;
+    position: relative; height: 360px; margin-top: 12px; overflow: hidden;
     background: #141a26;
   }
   .hero svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -54,25 +54,34 @@
     display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 12px;
   }
   .cell {
-    background: #fffdf6; border-top: 4px solid #141414; padding: 12px 13px 10px 13px;
-    height: 180px;
+    background: #fffdf6; border-top: 4px solid #141414; padding: 11px 13px 9px 13px;
+    height: 150px;
   }
   .cell .head { display: flex; align-items: center; gap: 9px; }
   .cell .head svg { flex: 0 0 44px; width: 44px; height: 44px; }
   .cell h2 { font-size: 21px; font-weight: 900; letter-spacing: 0.2px; line-height: 1.05; }
-  .cell p { font-size: 18.5px; line-height: 1.32; color: #33302a; margin-top: 8px; }
+  .cell p { font-size: 18px; line-height: 1.3; color: #33302a; margin-top: 7px; }
   .cell.c-blue { border-top-color: #2f6fb2; }
   .cell.c-red { border-top-color: #b91c1c; }
   .cell.c-orange { border-top-color: #d97a1f; }
   .cell.c-green { border-top-color: #2e7d4f; }
   .cell.c-purple { border-top-color: #5b4a8a; }
   .cell.c-gray { border-top-color: #6b6b6b; }
+  .cell.c-teal { border-top-color: #0f766e; }
   .cell ul { list-style: none; margin-top: 7px; }
   .cell ul li { font-size: 16.5px; line-height: 1.3; color: #33302a; padding-left: 14px; position: relative; margin-bottom: 5px; }
   .cell ul li::before { content: "•"; position: absolute; left: 0; color: #b91c1c; font-weight: 900; }
+  /* ---------- briefs band ---------- */
+  .briefs { margin-top: 10px; border-top: 3px solid #141414; padding-top: 7px; }
+  .briefs-title { font-size: 17px; font-weight: 900; letter-spacing: 3px; }
+  .briefs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; margin-top: 5px; }
+  .briefs ul { list-style: none; }
+  .briefs li { font-size: 17px; line-height: 1.28; color: #33302a; padding-left: 13px; position: relative; margin-bottom: 3px; }
+  .briefs li::before { content: "•"; position: absolute; left: 0; color: #b91c1c; font-weight: 900; }
+  .briefs li b { color: #141414; }
   /* ---------- footer ---------- */
   .footer {
-    margin-top: 12px; border-top: 1px solid #141414; padding-top: 8px;
+    margin-top: 8px; border-top: 1px solid #141414; padding-top: 7px;
     text-align: center; font-size: 15px; letter-spacing: 2.5px; font-weight: 700; color: #5a5348;
   }
 </style>
@@ -220,15 +229,29 @@
       </div>
       <p>Senate passes it unanimously; now on Trump&rsquo;s desk. White House won&rsquo;t say if he signs.</p>
     </div>
-    <div class="cell c-gray">
+    <div class="cell c-teal">
       <div class="head">
-        <svg viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" rx="3" fill="#ffffff" stroke="#141414" stroke-width="1.8"/><line x1="14" y1="15" x2="30" y2="15" stroke="#141414" stroke-width="2"/><line x1="14" y1="22" x2="30" y2="22" stroke="#141414" stroke-width="2"/><line x1="14" y1="29" x2="24" y2="29" stroke="#141414" stroke-width="2"/></svg>
-        <h2>MORE FROM THE DAY</h2>
+        <svg viewBox="0 0 44 44"><rect x="8" y="5" width="2.6" height="34" fill="#5a5348"/><rect x="10.6" y="6" width="28" height="20" fill="#ffffff" stroke="#141414" stroke-width="1.2"/><rect x="10.6" y="6" width="28" height="6.7" fill="#ff9933"/><rect x="10.6" y="19.3" width="28" height="6.7" fill="#138808"/><circle cx="24.6" cy="16" r="3.4" fill="none" stroke="#000080" stroke-width="1.2"/></svg>
+        <h2>INDIA: SEATS +50%</h2>
       </div>
+      <p>Parliament passes delimitation; a third of seats reserved for women from 2029.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div class="briefs-title">THE DAY IN BRIEF</div>
+    <div class="briefs-cols">
       <ul>
-        <li>NATO split on shooting down missiles over Ukraine.</li>
-        <li>Kharkiv bus station strike kills 6.</li>
-        <li>Kim tours Tianjin on his final day.</li>
+        <li><b>NATO split</b> on shooting down missiles over Ukraine.</li>
+        <li><b>Kharkiv bus station</b> strike kills 6.</li>
+        <li><b>Kim tours Tianjin</b> on his final day in China.</li>
+        <li><b>Houthi missile debris</b> wounds 4 in Riyadh.</li>
+      </ul>
+      <ul>
+        <li><b>100+ feared dead</b> as migrant boat sinks off Mauritania.</li>
+        <li><b>Storm floods</b> 20,000 shelters in Gaza.</li>
+        <li><b>Ressa faces judges&rsquo;</b> questions at Duterte&rsquo;s ICC trial.</li>
+        <li><b>Gambia votes with marbles</b> in Saturday&rsquo;s election.</li>
       </ul>
     </div>
   </div>

@@ -23,11 +23,19 @@ five more verified stories plus a "More from the day" strip:
 - **Chips to China** — Nvidia's Huang tells the Senate some AI chips
   reached China; Lutnick to testify Dec 17.
 - **Epstein bill** — Senate passes it unanimously; now on Trump's desk.
+- **India: seats +50%** — Parliament passes delimitation; a third of
+  seats reserved for women from 2029.
+
+Plus **The Day in Brief**: NATO split on shooting down missiles,
+Kharkiv bus station strike (6 killed), Kim's Tianjin tour, Houthi
+missile debris wounding 4 in Riyadh, 100+ feared dead off Mauritania,
+storm flooding 20,000 shelters in Gaza, Ressa facing judges' questions
+at Duterte's ICC trial, Gambia voting with marbles.
 
 ## Files
 
 - `poster.html` — the page that draws the image (HTML + inline SVG).
-- `entry.png` — the rendered image, 1024×1024, 192,765 bytes.
+- `entry.png` — the rendered image, 1024×1024, 218,221 bytes.
 - `main.py` — the entry program: copies `entry.png` to
   `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Byte-for-byte copy, no network, deterministic.

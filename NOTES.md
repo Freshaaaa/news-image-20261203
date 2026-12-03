@@ -49,10 +49,19 @@ bill (unverified timing) — the image carries no date-risky story.
 - **v4 (final)** — left fire moved onto the domed opera house, clear
   of the tag. Both fires visible, smoke reads as smoke, all titles on
   one line, all text legible at 300px wide.
+- **v5** — the user asked "masa iya world news isi berita cuman
+  segitu?" Fair: v4 carried 9 items. Added a sixth panel (INDIA:
+  Rajya Sabha 177–65, verified by The Hindu BusinessLine / TBS /
+  AsiaToday) and a "THE DAY IN BRIEF" band with 8 more verified
+  one-liners (NATO split, Kharkiv 6, Kim Tianjin, Houthi debris
+  Riyadh via Al Jazeera, Mauritania boat 100+ feared dead, Gaza storm
+  20,000 shelters, Ressa at the ICC, Gambia marbles). Hero shrank
+  412→360px, cells 180→150px. Total: 15 story items. PNG 218,221
+  bytes.
 
 ## Entry program
 
 `main.py` copies `entry.png` byte-for-byte to
 `$MAKEFUN_OUTPUT_DIR/entry.png`. Run twice locally: identical bytes
-both times (sha256 checked). PNG 192,765 bytes, 1024×1024 — inside
+both times (sha256 checked). PNG 218,221 bytes, 1024×1024 — inside
 the 1 MiB / 1024×1024 gate.
