@@ -9,8 +9,9 @@ A dense one-page front page, 1024×1024 PNG, drawn as flat vector art
 with real text — no photographs, no AI-generated imagery. It names the
 day in the masthead and carries **45 dated stories** in the format the
 series' recent winners use (45–49 stories): a stats bar, a region
-count, a hero, twelve story cards with status pills and sources, 32
-one-line briefs with sources, a date-check strip and a status legend.
+count, a hero, a world map with numbered pins, twelve numbered story
+cards with status pills and sources, 32 one-line briefs with sources,
+a date-check strip and a status legend.
 
 - **Hero: Kyiv under fire** — at least 24 killed across Ukraine, 10 in
   the capital; German embassy and National Opera hit; Rubio warns the
@@ -34,7 +35,7 @@ one-line briefs with sources, a date-check strip and a status legend.
 ## Files
 
 - `poster.html` — the page that draws the image (HTML + inline SVG).
-- `entry.png` — the rendered image, 1024×1024, 340,327 bytes.
+- `entry.png` — the rendered image, 1024×1024, 347,759 bytes.
 - `main.py` — the entry program: copies `entry.png` to
   `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Byte-for-byte copy, no network, deterministic.

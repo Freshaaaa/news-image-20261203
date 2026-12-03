@@ -16,12 +16,14 @@ Layout (top to bottom):
     least 24 people across Ukraine (10 in the capital); the German
     embassy and the National Opera were hit. NATO foreign ministers met
     in Brussels the same day and US Secretary of State Marco Rubio
-    warned the war could "metastasize".
-  * Twelve story cards, each with a region label, a status pill
-    (CONFIRMED / REPORTED) and its outlet: Nepal (5,366 dead), Kim in
-    Beijing, November +2.05C, chips to China, Epstein bill, India
-    seats +50%, Ressa at the ICC, Houthi missile, boat sinks off
-    Mauritania, Gaza storm, Brent $95.53, Ford leaves Cologne.
+    warned the war could "metastasize". Beside the hero, a world map
+    (WHERE IT HAPPENED) pins stories 1-13 to their places, with a key.
+  * Twelve numbered story cards (2-13), each with a region label, a
+    status pill (CONFIRMED / REPORTED) and its outlet: Nepal (5,366
+    dead), Kim in Beijing, November +2.05C, chips to China, Epstein
+    bill, India seats +50%, Ressa at the ICC, Houthi missile, boat
+    sinks off Mauritania, Gaza storm, Brent $95.53, Ford leaves
+    Cologne.
   * Also on Thursday 3 December — 32 more dated stories, each with
     its source, numbered 14-45 in three columns: NATO split, Kharkiv
     bus station, Kim's Tianjin tour, US Supreme Court, Canada
@@ -49,7 +51,7 @@ vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 340,327 bytes, under the 1 MiB cap.
+bytes. The PNG is 347,759 bytes, under the 1 MiB cap.
 """
 
 import os

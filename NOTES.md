@@ -72,10 +72,20 @@ bill (unverified timing) — the image carries no date-risky story.
   the page (briefs 44–45 + date check + legend cut off); fixed by
   shrinking hero 182→165px, cards 121→110px, briefs 11→10.5px and
   shortening the longest briefs. PNG 340,327 bytes.
+- **v7 (map)** — the user ordered the map added. Hero split: Kyiv
+  scene on the left, a world map (WHERE IT HAPPENED) on the right
+  with 13 numbered pins (1 Kyiv, 2 Nepal, 3 Beijing, 4 Global, 5/6
+  DC, 7 Delhi, 8 Hague, 9 Riyadh, 10 Mauritania, 11 Gaza, 12 Hormuz,
+  13 Cologne) and a key; the 12 cards now carry matching number
+  badges 2–13. Bug caught in review: an edit that added the number
+  badge had replaced the `.card .region` CSS rule, so region labels
+  lost their size and wrapped to two lines; restored the rule at 8px
+  and shrank the card icons (21→19px) and badges (16→15px). PNG
+  347,759 bytes.
 
 ## Entry program
 
 `main.py` copies `entry.png` byte-for-byte to
 `$MAKEFUN_OUTPUT_DIR/entry.png`. Run twice locally: identical bytes
-both times (sha256 checked). PNG 340,327 bytes, 1024×1024 — inside
+both times (sha256 checked). PNG 347,759 bytes, 1024×1024 — inside
 the 1 MiB / 1024×1024 gate.
