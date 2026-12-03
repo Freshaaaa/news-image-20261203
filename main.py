@@ -16,8 +16,11 @@ Layout (top to bottom):
     least 24 people across Ukraine (10 in the capital); the German
     embassy and the National Opera were hit. NATO foreign ministers met
     in Brussels the same day and US Secretary of State Marco Rubio
-    warned the war could "metastasize". Beside the hero, a world map
-    (WHERE IT HAPPENED) pins stories 1-13 to their places, with a key.
+    warned the war could "metastasize". The scene is cropped to the
+    skyline-and-flames band and both rooftop fires are enlarged so
+    they read at the poster's size. Beside the hero, a world map
+    (WHERE IT HAPPENED) pins stories 1-13 to their places, with a
+    key; the Global story (4) is pinned in the open Atlantic.
   * Twelve numbered story cards (2-13), each with a region label, a
     status pill (CONFIRMED / REPORTED) and its outlet: Nepal (5,366
     dead), Kim in Beijing, November +2.05C, chips to China, Epstein
@@ -51,7 +54,7 @@ vector art + real text, no photographs, no generated imagery) and was
 rendered to entry.png with a headless browser at exactly 1024x1024.
 This program only copies those bytes to the output directory: no
 network, no randomness, no timestamps — two runs write identical
-bytes. The PNG is 347,759 bytes, under the 1 MiB cap.
+bytes. The PNG is 353,913 bytes, under the 1 MiB cap.
 """
 
 import os

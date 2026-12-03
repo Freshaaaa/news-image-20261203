@@ -82,10 +82,19 @@ bill (unverified timing) — the image carries no date-risky story.
   lost their size and wrapped to two lines; restored the rule at 8px
   and shrank the card icons (21→19px) and badges (16→15px). PNG
   347,759 bytes.
+- **v8 (map + hero fixes)** — the user said "perbaiki dulu" after the
+  two remaining gaps were named (crude map blobs, right flame hidden).
+  Redrew the map continents from rough coastline points (separate
+  Europe/Africa/Asia with a Mediterranean gap and a Red Sea gap,
+  India triangle, SE Asia, Arabia bump, Britain, Australia) and
+  re-placed all 13 pins on land; the Global pin (4) moved to the open
+  Atlantic. Hero scene cropped to the skyline-and-flames band
+  (viewBox y 100–412) and both fires enlarged (tips + glow) so they
+  read at the poster's size. PNG 353,913 bytes.
 
 ## Entry program
 
 `main.py` copies `entry.png` byte-for-byte to
 `$MAKEFUN_OUTPUT_DIR/entry.png`. Run twice locally: identical bytes
-both times (sha256 checked). PNG 347,759 bytes, 1024×1024 — inside
+both times (sha256 checked). PNG 353,913 bytes, 1024×1024 — inside
 the 1 MiB / 1024×1024 gate.
