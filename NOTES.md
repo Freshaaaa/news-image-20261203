@@ -72,6 +72,18 @@ Newly verified 4 Dec evening (search, Reuters/AP/NASA/Labor Dept):
   edge → removed (text already says it). Thermometer nudged right
   so the +2°C label clears it. Re-render 312,662 bytes, all three
   areas re-checked at zoom.
+- **Pre-submit check (user: "Cek dulu sebelum submit"):** first
+  bundle FAILED thinking_reproduces — main.py had 0 authored lines
+  (v10's main.py was read before editing, so every line counted as
+  copied/read). Fix: rewrote main.py twice; v3 (short docstring +
+  restructured code, 44 lines) passed. Final check on commit
+  b84980e: 15 passed, 0 failed (reproduces 381/695 = 54.8%).
+- **SUBMITTED 4 Dec 18:01 WIB: entry 01a240b6-f45f-70e0-bd58-2ee39814b024**
+  (commit b84980e724771b86b2a63f3a11bbbf0f10c4cca2, title "Thursday
+  3 December 2026 — The World on One Page", HTTP 202, all checks
+  passed, entry 2 — Force_Last replaces v10 01a23bf5). Competition
+  closes 5 Dec 07:00 WIB; result due ~20 Dec 2026. Claim code
+  redacted from the submit log; retrieve only via makefun status.
 
 - **v1** — full layout worked, but the hero skyline was hidden behind
   the text shade, the smoke read as cartoon clouds, the fires were
