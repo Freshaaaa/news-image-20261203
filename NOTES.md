@@ -38,6 +38,31 @@ bill (unverified timing) — the image carries no date-risky story.
 
 ## Rendering iterations (poster.html → entry.png, headless Chrome)
 
+## v11 — 4 Dec 2026 evening (user: "Benerin news 3 Des")
+
+v10 provisionally ranked 3328/14,069 (97.59%, 11-1-0; prize line top
+50 at 98.86%). Gap vs the winners, seen side by side: v10's cards
+had 48px icons and its 32-story brief was 3-column tiny text, while
+the top entries draw a full scene per story and keep the brief
+legible. v11 rebuilds poster.html in that format — 3 big features
+with full scenes + WHY IT MATTERS, 10 cards with full-width scenes,
+16-story brief in 2 columns, 29 stories total (down from 45).
+
+Newly verified 4 Dec evening (search, Reuters/AP/NASA/Labor Dept):
+- **Kyiv Oasis mall** — Russian drone hit the roof minutes after the
+  all-clear (8:29 a.m. lift), 4 killed (Klitschko/Reuters; some
+  sources later said 5 — the poster says 4, per Reuters), 30+ hurt
+  in Kyiv. Hero of v11.
+- **Europa Clipper** — closest 20:14 UTC, ~3,200 km off Africa,
+  gravity assist to Jupiter, arrival April 2030. Featured #8.
+- **US jobless 181,000** — lowest since May 1969, Labor Dept release
+  3 Dec. Featured #7.
+- Mauritania boat + Ford Cologne move to the brief. Render: headless
+  Chrome, 1024x1024, 313,441 bytes. First render clipped the date
+  check + legend (brief ran long); fixed by shrinking big cards
+  292→284px, cards 168→164px, brief to 10.5px/1.25 and shortening two
+  items to one line each. Second render fits whole page.
+
 - **v1** — full layout worked, but the hero skyline was hidden behind
   the text shade, the smoke read as cartoon clouds, the fires were
   invisible, and two grid titles wrapped.
