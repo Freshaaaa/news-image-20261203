@@ -62,6 +62,16 @@ Newly verified 4 Dec evening (search, Reuters/AP/NASA/Labor Dept):
   check + legend (brief ran long); fixed by shrinking big cards
   292→284px, cards 168→164px, brief to 10.5px/1.25 and shortening two
   items to one line each. Second render fits whole page.
+- **Zoom QC 4 Dec 17:52 (user: "Zoom ada kesalahan ga") — 3 fixes:**
+  region counts summed to 28, not 29 (E Europe 6→5, W Europe 5→6,
+  N America 4→6, Global 4→2, Mideast 3→4 — Brent counted as Mideast
+  via Hormuz); chips card wording "Huang vows to tell China chip
+  diversion" was garbled and copied from a rival's card → "Huang
+  admits some AI chips reached China; warns blunt bans aid rivals.";
+  Epstein scene's "ON TRUMP'S DESK" label was clipped at the top
+  edge → removed (text already says it). Thermometer nudged right
+  so the +2°C label clears it. Re-render 312,662 bytes, all three
+  areas re-checked at zoom.
 
 - **v1** — full layout worked, but the hero skyline was hidden behind
   the text shade, the smoke read as cartoon clouds, the fires were
